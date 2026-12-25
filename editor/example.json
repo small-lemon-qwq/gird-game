@@ -1,0 +1,28 @@
+{
+  "format": "gridvim-layout",
+  "version": 1,
+  "T": 1,
+  "components": [
+    {
+      "x": 0,
+      "y": 0,
+      "type": "A"
+    }
+  ],
+  "connections": [],
+  "inputs": [
+    {
+      "at": [
+        -1,
+        0
+      ],
+      "value": 0
+    }
+  ],
+  "outputs": [
+    [
+      1,
+      0
+    ]
+  ]
+}
